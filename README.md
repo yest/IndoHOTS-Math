@@ -19,6 +19,7 @@ The [final dataset](IndoHOTS_Math.csv) is a UTF-8 CSV with one question per reco
 | [IndoHOTS.ipynb](IndoHOTS.ipynb) | Colab notebook for training and evaluating Naive Bayes, SVM, logistic regression, IndoBERT, and IndoLEM. |
 | [IndoHOTS_Experiment.zip](IndoHOTS_Experiment.zip) | Notebook input with the final dataset, question-family assignments, fixed splits, and preparation records. |
 | [analyze_grouped_results.py](analyze_grouped_results.py) | Script that verifies saved predictions and recomputes the statistics reported in the paper. |
+| [IndoHOTS_Grouped_Results_20261029T031313Z_260960.zip](IndoHOTS_Grouped_Results_20261029T031313Z_260960.zip) | Archived run used in the paper, including per-question predictions, metrics, validation logs, and environment details. |
 
 The benchmark uses the following fixed splits. Related questions identified as belonging to the same family stay in the same partition within each scenario.
 
